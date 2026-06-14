@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scanity — Gestão de Estoque para Empresas</title>
+  <meta name="description" content="Sistema de gestão de estoque online para empresas. Cadastro por QR Code, movimentações, contagens e relatórios. 100% web, sem instalação.">
+  <meta name="keywords" content="gestão de estoque, controle de inventário, estoque online, QR Code estoque, bipagem, controle de produtos">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Scanity">
+  <meta name="language" content="pt-BR">
+  <link rel="canonical" href="https://scanity.com.br/#">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Scanity — Gestão de Estoque para Empresas">
+  <meta property="og:description" content="Controle de estoque online com QR Code, bipagem rápida e suporte a múltiplas empresas. 100% web, sem instalar nada.">
+  <meta property="og:url" content="https://scanity.com.br/#">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Scanity">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scanity — Gestão de Estoque para Empresas">
+  <meta name="twitter:description" content="Controle de estoque online com QR Code, bipagem rápida e suporte a múltiplas empresas. 100% web.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js"></script>
+
+  <!-- Structured Data: Software Application -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Scanity",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "All",
+    "description": "Sistema de gestão de estoque com suporte a QR Code, bipagem, movimentações e relatórios.",
+    "url": "https://scanity.com.br/#",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "BRL"
+    }
+  }
+  </script>
+
+  <!-- Structured Data: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Scanity",
+    "url": "https://scanity.com.br/#",
+    "description": "Gestão de estoque online para empresas."
+  }
+  </script>
+</head>
+<body>
+  <div class="bg-grid"></div>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <img src="/logo-bg-light.svg" alt="Scanity Logo" style="height: 30px;">
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#faq">FAQ</a>
+        <div style="display:flex; gap:12px; margin-left:24px;">
+          <a href="https://app.scanity.com.br/#/auth" class="btn btn-ghost btn-nav">Entrar</a>
+          <a href="https://app.scanity.com.br/#/auth/criar-conta" class="btn btn-primary btn-nav" style="color: #fff;">Criar Conta Grátis</a>
+        </div>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero">
+    <div class="hero-shape hero-shape-1"></div>
+    <div class="hero-shape hero-shape-2"></div>
+    <div class="container">
+      <div class="hero-content reveal">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          Para uma ou várias empresas
+        </div>
+        <h1 class="hero-title">
+          Controle de estoque que <span>realmente funciona.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Controle de estoque para quem não pode errar. Cadastre produtos por QR Code ou leitura rápida, acompanhe cada movimentação em tempo real e gerencie várias empresas em um só lugar — sem bagunça.
+        </p>
+        <div class="hero-actions">
+          <a href="https://app.scanity.com.br/#/auth/criar-conta" class="btn btn-primary">Criar Conta Grátis</a>
+          <a href="#como-funciona" class="btn btn-ghost">Ver na Prática &rarr;</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal-delay-2">
+        <div class="hero-dashboard">
+          <div class="hero-dashboard-inner">
+            <div class="hero-widget">
+              <div class="hero-widget-tag"></div>
+              <div class="hero-widget-text"></div>
+              <div class="hero-widget-bar long"></div>
+            </div>
+            <div class="hero-widget">
+              <div class="hero-widget-tag"></div>
+              <div class="hero-widget-text short"></div>
+              <div class="hero-widget-bar short"></div>
+            </div>
+            <div class="hero-widget">
+              <div class="hero-widget-tag"></div>
+              <div class="hero-widget-text"></div>
+              <div class="hero-widget-bar mid"></div>
+            </div>
+            <div class="hero-widget">
+              <div class="hero-widget-tag"></div>
+              <div class="hero-widget-text"></div>
+              <div class="hero-widget-bar full"></div>
+            </div>
+            <div class="hero-widget">
+              <div class="hero-widget-tag"></div>
+              <div class="hero-widget-text short"></div>
+              <div class="hero-widget-bar mid"></div>
+            </div>
+            <div class="hero-widget">
+              <div class="hero-widget-tag"></div>
+              <div class="hero-widget-text"></div>
+              <div class="hero-widget-bar short"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HIGHLIGHTS
+       ============================================================ -->
+  <section class="stats-bar reveal">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number"><iconify-icon icon="ph:lightning"></iconify-icon></div>
+          <div class="stat-label">100% online</div>
+          <div class="stat-sub">Nada para instalar ou configurar</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><iconify-icon icon="ph:lock-key"></iconify-icon></div>
+          <div class="stat-label">Dados isolados</div>
+          <div class="stat-sub">Cada empresa com seu espaço seguro</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><iconify-icon icon="ph:device-mobile"></iconify-icon></div>
+          <div class="stat-label">Qualquer dispositivo</div>
+          <div class="stat-sub">Computador, tablet ou celular</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><iconify-icon icon="ph:shield-check"></iconify-icon></div>
+          <div class="stat-label">Conformidade LGPD</div>
+          <div class="stat-sub">Seus dados são só seus</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FUNCIONALIDADES
+       ============================================================ -->
+  <section class="section features" id="funcionalidades">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Funcionalidades</div>
+        <h2 class="section-title">Tudo que você precisa para dominar seu estoque</h2>
+        <p class="section-desc">Do cadastro de produtos aos relatórios, cada funcionalidade foi pensada para dar controle total sobre o estoque da sua empresa.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon"><iconify-icon icon="ph:package"></iconify-icon></div>
+          <h3>Controle de Estoque</h3>
+          <p>Veja quanto tem de cada produto e receba um alerta antes de acabar. Nunca mais perca uma venda por falta de mercadoria.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon"><iconify-icon icon="ph:clock-counter-clockwise"></iconify-icon></div>
+          <h3>Histórico de Movimentações</h3>
+          <p>Cada entrada e saída registrada com data, hora e responsável. Saiba exatamente o que aconteceu e quando.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon"><iconify-icon icon="ph:qr-code"></iconify-icon></div>
+          <h3>QR Code e Bipagem</h3>
+          <p>Leitura instantânea por QR Code ou bipagem rápida com qualquer dispositivo. Entrada de estoque em segundos, sem digitar nada.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><iconify-icon icon="ph:clipboard-text"></iconify-icon></div>
+          <h3>Contagens de Inventário</h3>
+          <p>Conte o estoque, compare com o sistema e ajuste as diferenças em minutos. Chega de planilha no fim do mês.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon"><iconify-icon icon="ph:chart-bar"></iconify-icon></div>
+          <h3>Relatórios</h3>
+          <p>Descubra quais produtos mais vendem, o que está parado e onde está seu dinheiro. Decisões melhores com dados reais.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon"><iconify-icon icon="ph:shield-check"></iconify-icon></div>
+          <h3>Permissões por Perfil</h3>
+          <p>Defina o que cada pessoa pode ver e fazer. Do dono ao operador, cada um acessa só o que precisa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       COMO FUNCIONA
+       ============================================================ -->
+  <section class="section" id="como-funciona">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Como Funciona</div>
+        <h2 class="section-title">Em 3 passos você está no controle</h2>
+        <p class="section-desc">Simples de começar, poderoso para crescer. Sua operação pronta em minutos.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-number">1</div>
+          <h3>Crie sua conta</h3>
+          <p>Cadastro em 2 minutos. Convide sua equipe, defina os acessos e pronto.</p>
+        </div>
+        <div class="step reveal reveal-delay-1">
+          <div class="step-number">2</div>
+          <h3>Cadastre os produtos</h3>
+          <p>Cadastre via QR Code ou bipagem rápida, defina categorias, vincule fornecedores e adicione fotos. Tudo em tela, sem complicação.</p>
+        </div>
+        <div class="step reveal reveal-delay-2">
+          <div class="step-number">3</div>
+          <h3>Acompanhe tudo</h3>
+          <p>Movimentações, contagens e relatórios atualizados em tempo real. Nada passa despercebido.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SPOTLIGHT
+       ============================================================ -->
+  <section class="section spotlight">
+    <div class="container">
+
+      <!-- Spotlight 1: Stock -->
+      <div class="spotlight-item">
+        <div class="spotlight-visual spotlight-visual-left reveal">
+          <div class="spotlight-grid-block">
+            <div class="spotlight-block">
+              <div class="spotlight-block-header">
+                <div class="spotlight-block-dot dot-green"></div>
+              </div>
+              <div class="spotlight-block-count">1.250</div>
+              <div class="spotlight-block-line"></div>
+            </div>
+            <div class="spotlight-block">
+              <div class="spotlight-block-header">
+                <div class="spotlight-block-dot dot-yellow"></div>
+              </div>
+              <div class="spotlight-block-count">340</div>
+              <div class="spotlight-block-line"></div>
+            </div>
+            <div class="spotlight-block">
+              <div class="spotlight-block-header">
+                <div class="spotlight-block-dot dot-green"></div>
+              </div>
+              <div class="spotlight-block-count">890</div>
+              <div class="spotlight-block-line"></div>
+            </div>
+            <div class="spotlight-block">
+              <div class="spotlight-block-header">
+                <div class="spotlight-block-dot dot-red"></div>
+              </div>
+              <div class="spotlight-block-count">12</div>
+              <div class="spotlight-block-line"></div>
+            </div>
+            <div class="spotlight-block">
+              <div class="spotlight-block-header">
+                <div class="spotlight-block-dot dot-green"></div>
+              </div>
+              <div class="spotlight-block-count">560</div>
+              <div class="spotlight-block-line"></div>
+            </div>
+            <div class="spotlight-block">
+              <div class="spotlight-block-header">
+                <div class="spotlight-block-dot dot-green"></div>
+              </div>
+              <div class="spotlight-block-count">1.780</div>
+              <div class="spotlight-block-line"></div>
+            </div>
+          </div>
+        </div>
+        <div class="spotlight-content reveal reveal-delay-1">
+          <h2>Estoque em tempo real, sem surpresas</h2>
+          <p>Veja o estoque de cada produto em tempo real, com cores que mostram o status de cara. Quando algo está perto do mínimo, o alerta chega antes de faltar.</p>
+          <div class="spotlight-features">
+            <div class="spotlight-feature"><span class="spotlight-check"><iconify-icon icon="ph:check"></iconify-icon></span> Quantidade atual e estoque mínimo por produto</div>
+            <div class="spotlight-feature"><span class="spotlight-check"><iconify-icon icon="ph:check"></iconify-icon></span> Alertas visuais de nível crítico</div>
+            <div class="spotlight-feature"><span class="spotlight-check"><iconify-icon icon="ph:check"></iconify-icon></span> Painéis separados por empresa e por categoria</div>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Spotlight 2: Audit -->
+      <div class="spotlight-item">
+        <div class="spotlight-content reveal reveal-delay-1">
+          <h2>Trilha de auditoria completa</h2>
+          <p>Cada entrada, saída e contagem fica registrada com data, hora e responsável. Se precisar saber o que aconteceu há 6 meses, está tudo lá — na palma da mão.</p>
+          <div class="spotlight-features">
+            <div class="spotlight-feature"><span class="spotlight-check"><iconify-icon icon="ph:check"></iconify-icon></span> Histórico completo de entradas e saídas</div>
+            <div class="spotlight-feature"><span class="spotlight-check"><iconify-icon icon="ph:check"></iconify-icon></span> Contagens de inventário com registro de divergências</div>
+            <div class="spotlight-feature"><span class="spotlight-check"><iconify-icon icon="ph:check"></iconify-icon></span> Relatórios de produtos mais movimentados</div>
+          </div>
+        </div>
+        <div class="spotlight-visual spotlight-visual-left reveal">
+          <div class="spotlight-grid-block">
+            <div class="spotlight-block" style="grid-column: span 3;">
+              <div class="spotlight-block-header">
+                <div class="spotlight-block-dot dot-green"></div>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <div style="height:3px;background:rgba(255,255,255,0.15);border-radius:2px;width:45%;"></div>
+                <div style="height:3px;background:rgba(255,255,255,0.15);border-radius:2px;width:30%;"></div>
+                <div style="height:3px;background:rgba(255,255,255,0.08);border-radius:2px;width:60%;"></div>
+                <div style="height:3px;background:rgba(255,255,255,0.08);border-radius:2px;width:35%;"></div>
+                <div style="height:3px;background:rgba(255,255,255,0.06);border-radius:2px;width:50%;"></div>
+                <div style="height:3px;background:rgba(255,255,255,0.06);border-radius:2px;width:28%;"></div>
+              </div>
+            </div>
+            <div class="spotlight-block" style="grid-column: span 3;">
+              <div class="spotlight-block-header">
+                <div class="spotlight-block-dot dot-yellow"></div>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <div style="height:3px;background:rgba(255,255,255,0.15);border-radius:2px;width:40%;"></div>
+                <div style="height:3px;background:rgba(255,255,255,0.15);border-radius:2px;width:55%;"></div>
+                <div style="height:3px;background:rgba(255,255,255,0.08);border-radius:2px;width:48%;"></div>
+                <div style="height:3px;background:rgba(255,255,255,0.08);border-radius:2px;width:32%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA MEIO DE PÁGINA
+       ============================================================ -->
+  <section class="section cta-mid" id="planos">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Comece Agora</div>
+        <h2 class="section-title">Crie sua conta gratuitamente</h2>
+        <p class="section-desc">Sem planos, sem cobrança, sem surpresas. Cadastre-se e comece a gerenciar seu estoque hoje mesmo.</p>
+      </div>
+      <div class="reveal reveal-delay-1" style="text-align:center;">
+        <a href="https://app.scanity.com.br/#/auth/criar-conta" class="btn btn-primary" style="font-size:1.0625rem;padding:16px 40px;">Criar Conta Grátis</a>
+        <p style="margin-top:12px;font-size:0.85rem;color:var(--text-muted);">Sem cartão de crédito. Acesso imediato.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FAQ
+       ============================================================ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">FAQ</div>
+        <h2 class="section-title">Perguntas frequentes</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-question">
+            Meus dados ficam separados dos dados de outras empresas?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim. Cada empresa criada no Scanity tem seus próprios dados totalmente isolados. Produtos, estoques e movimentações de uma empresa nunca se misturam com os de outra. Perfeito para redes de franquias, grupos empresariais ou contadores que gerenciam múltiplos clientes — todo mundo no mesmo sistema, mas cada um no seu espaço.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-1">
+          <button class="faq-question">
+            Quais formatos de QR Code e leitura são suportados?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>O Scanity lê QR Code e os principais formatos de código de barras do mercado: EAN-13, UPC-A, Code 128, Code 39 e Data Matrix. Use um leitor USB, Bluetooth ou até a câmera do celular para bipagem rápida na entrada de estoque — o que for mais prático para você.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-2">
+          <button class="faq-question">
+            Como controlo o que cada pessoa da equipe pode acessar?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Você define o perfil de cada pessoa: Administrador, Operador de Estoque ou Visualizador. Cada perfil libera ou bloqueia partes do sistema. E se precisar de algo mais personalizado, você pode criar seus próprios perfis com exatamente as permissões que quiser.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-3">
+          <button class="faq-question">
+            Os dados ficam seguros? Onde são armazenados?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Seus dados ficam criptografados o tempo todo — tanto guardados quanto em trânsito. Fazemos backup automático todo dia, com redundância geográfica. E tudo está em conformidade com a LGPD. Seus dados são seus, e só seus.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-4">
+          <button class="faq-question">
+            Precisa instalar alguma coisa?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Nada. O Scanity é 100% online. Abre no navegador do computador, tablet ou celular e funciona. Sem instalação, sem servidor, sem complicação.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA
+       ============================================================ -->
+  <section class="section cta-section" id="comecar">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Pronto para ter controle total do seu estoque?</h2>
+        <p class="section-desc">Crie sua conta gratuita e descubra como é simples gerenciar estoque com precisão. Sem instalar nada, sem cartão de crédito.</p>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <a href="https://app.scanity.com.br/#/auth/criar-conta" class="btn btn-primary">Criar Conta Grátis</a>
+        <p class="cta-note">Grátis. Sem cartão de crédito. Acesso imediato.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Scanity</h3>
+          <p>Gestão de estoque para empresas que precisam de controle total, rastreabilidade e inteligência no inventário.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Produto</h4>
+          <ul>
+            <li><a href="#funcionalidades">Funcionalidades</a></li>
+            <li><a href="#como-funciona">Como Funciona</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Carreiras</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacidade</a></li>
+            <li><a href="#">Termos de Uso</a></li>
+            <li><a href="#">LGPD</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Scanity. Todos os direitos reservados.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="GitHub"><iconify-icon icon="ph:github-logo"></iconify-icon></a>
+          <a href="#" aria-label="LinkedIn"><iconify-icon icon="ph:linkedin-logo"></iconify-icon></a>
+          <a href="#" aria-label="Twitter"><iconify-icon icon="ph:x-logo"></iconify-icon></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script>
+    // ---- Navbar Scroll Effect ----
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 10);
+    });
+
+    // ---- Mobile Menu Toggle ----
+    const toggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    // ---- Close mobile menu on link click ----
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // ---- Scroll Reveal ----
+    const revealElements = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+    revealElements.forEach(el => observer.observe(el));
+
+    // ---- FAQ Accordion ----
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const isOpen = item.classList.contains('open');
+
+        // Close all
+        document.querySelectorAll('.faq-item.open').forEach(openItem => {
+          openItem.classList.remove('open');
+        });
+
+        // Toggle current
+        if (!isOpen) {
+          item.classList.add('open');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
